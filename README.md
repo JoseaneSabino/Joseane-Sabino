@@ -2,4 +2,4 @@
 - Estudante de Desenvolvimento de Sistemas
 - Focado em Python, HTML e CSS
 - Preparando-se para o mercado de tecnologia
-- Contato: joseane.batist123@gmail.com
+- Contato: joseanesabino.ads@gmail.com
